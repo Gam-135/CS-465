@@ -1,0 +1,20 @@
+[
+  {
+    "code": "GALR210214",
+    "name": "Gale Reef",
+    "image": "reef1.jpg",
+    "description": "Gale Reef - Experience the beauty of Gale Reef with relaxing beaches, clear water, and a getaway designed for travelers looking for a peaceful escape."
+  },
+  {
+    "code": "DAWR210315",
+    "name": "Dawson's Reef",
+    "image": "reef2.jpg",
+    "description": "Dawson's Reef - Dawson's Reef offers tropical views, comfortable accommodations, and activities that match the Travlr Getaways vacation experience."
+  },
+  {
+    "code": "CLAR210621",
+    "name": "Claire's Reef",
+    "image": "reef3.jpg",
+    "description": "Claire's Reef - Claire's Reef gives visitors a scenic destination where they can relax, explore, and enjoy a memorable island vacation."
+  }
+]
