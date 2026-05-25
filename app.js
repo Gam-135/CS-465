@@ -8,8 +8,9 @@ var hbs = require('hbs');
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 var travelRouter = require('./app_server/routes/travel');
-
+require('./app_server/models/db');
 var app = express();
+
 
 // view engine setup
 app.set('views', path.join(__dirname, 'app_server', 'views'));
