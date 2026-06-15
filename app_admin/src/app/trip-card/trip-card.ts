@@ -3,6 +3,7 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Router } from '@angular/router';
 import { Trip } from '../models/trip';
 import { TripData } from '../services/trip-data';
+import { Authentication } from '../services/authentication';
 
 @Component({
   selector: 'app-trip-card',
@@ -14,10 +15,11 @@ export class TripCard {
   @Input() trip!: Trip;
   @Output() tripDeleted = new EventEmitter<string>();
 
-  constructor(
-    private router: Router,
-    private tripData: TripData
-  ) {}
+ constructor(
+  private router: Router,
+  private tripData: TripData,
+  public authentication: Authentication
+) {}
 
   editTrip(trip: Trip): void {
     this.router.navigate(['/edit-trip'], {

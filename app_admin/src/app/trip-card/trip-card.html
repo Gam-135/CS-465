@@ -20,18 +20,20 @@
 
     <p class="card-text" [innerHTML]="trip.description"></p>
 
-    <button
-  type="button"
-  class="btn btn-warning"
-  (click)="editTrip(trip)">
-  Edit Trip
-</button>
+   @if (authentication.isLoggedIn()) {
+  <button
+    type="button"
+    class="btn btn-warning"
+    (click)="editTrip(trip)">
+    Edit Trip
+  </button>
 
-<button
-  type="button"
-  class="btn btn-danger ms-2"
-  (click)="deleteTrip(trip)">
-  Delete Trip
-</button>
+  <button
+    type="button"
+    class="btn btn-danger ms-2"
+    (click)="deleteTrip(trip)">
+    Delete Trip
+  </button>
+}
   </div>
 </div>

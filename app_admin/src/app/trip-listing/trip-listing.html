@@ -2,9 +2,11 @@
   <div class="d-flex justify-content-between align-items-center mb-3">
     <h2>Trips</h2>
 
-    <a class="btn btn-primary" routerLink="/add-trip">
-      Add Trip
-    </a>
+    @if (authentication.isLoggedIn()) {
+      <a class="btn btn-primary" routerLink="/add-trip">
+        Add Trip
+      </a>
+    }
   </div>
 
   <div class="row">
